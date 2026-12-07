@@ -1,0 +1,18 @@
+# Shared small/medium/large area-range thresholds for lunar-terrain benchmarks.
+# These values are copied from LunaCAD/configs/lunacad_*.yaml and are used by
+# all models under model_zoo/ when SOLVER.AREA_RANGE_SETTING is not explicitly
+# set in a model config.
+#
+# Format: DATASET_NAME -> [S-M, M-L], where
+#   small  : area < S-M^2
+#   medium : S-M^2 <= area < M-L^2
+#   large  : area >= M-L^2
+
+ChangE:
+  AREA_RANGE_SETTING: [20, 100]   # 10m / 50m
+
+LU:
+  AREA_RANGE_SETTING: [20, 100]   # 1km / 5km
+
+LUL100MT:
+  AREA_RANGE_SETTING: [71, 354]   # 10km / 50km
